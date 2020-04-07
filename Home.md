@@ -1,1 +1,47 @@
-Welcome to the ADB-Toolkit wiki!
+<p align="center"><center>
+    <a href="https://github.com/ASHWIN990/ADB-Toolkit">
+        <img alt="ADB-Toolkit" src="https://github.com/ASHWIN990/ADB-Toolkit/raw/master/screenshots/logo.png">
+        <h1>
+            ADB TOOLKIT V2.3
+        </h1>
+    </a>  
+    <b>
+        Tool for testing your Android device and HaHaHack someone Android Phone ( Don't use with wrong intentions ) 🤘🤘
+    </b>
+</p></center>
+
+## Inspiration
+
+ABD-Toolkit is one of my personal project, which i've started about 1.5 year earlier with an intention to help me use ADB tricks with ease as im doing some pentesting on an Android app i've used more ADB and got to know it's power and started to devlop this toolkit, i hope it will help some one.
+
+<p><hr></p>
+
+## Note
+
+ADB-Toolkit comes with no warranty and I'm not responsible for any thing you do to anyone with this tool this does not come under my responsibilty.
+
+<p><hr></p>
+
+## Introduction
+
+ADB-Toolkit is a BASH Script with 28 options and an METASPLOIT Section which has several options which is made to do easy penetration testing in Android Device. You can do preety much any thing with this script and test your android device is it safe or not. This script is made with the help of ADB (Android Debug Bridge) it's an tool which is used for the developers for debugging the android device, and then used by me to develop this tool.
+
+## Prerequisite
+
+<p align="center"><center>
+<h3>How to turn on USB Debugging</h3>
+<br>
+<a href="https://www.youtube.com/watch?v=0usgePpr8_Y">
+<img alt="ON USB DEBUGGING" src="https://img.youtube.com/vi/0usgePpr8_Y/0.jpg">
+<br><br>Link to video</a>
+<br></center>
+</p>
+
+### QUICK LINKS
+
+* [Home](https://github.com/ASHWIN990/ADB-Toolkit/wiki)
+* [Installation](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Installation)
+* [Prerequisite](https://github.com/ASHWIN990/ADB-Toolkit/wiki#Prerequisite)
+* [Scrrenshots](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Screenshots)
+* [ADB-Toolkit Options](https://github.com/ASHWIN990/ADB-Toolkit/wiki/ADB-Toolkit-Options)
+* [Metaploit Section](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Metasploit-Section)
