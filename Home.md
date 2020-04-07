@@ -41,11 +41,15 @@ ADB-Toolkit is a BASH Script with 28 options and an METASPLOIT Section which has
 ### QUICK LINKS
 
 * [Home](https://github.com/ASHWIN990/ADB-Toolkit/wiki)
-* [Installation](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Installation)
 * [Prerequisite](https://github.com/ASHWIN990/ADB-Toolkit/wiki#Prerequisite)
+* [Installation](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Installation)
+* [Usage](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Usage)
+    * [ADB-Toolkit Usage](https://github.com/ASHWIN990/ADB-Toolkit/wiki/ADB-Toolkit-Options)
+    * [Metaploit Section Usage](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Metasploit-Section)
+    * [How to Connect Remotely](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Remote-Connection)
+    * [How to Create Payload and install](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Payload-Creation)
+    * [How to Start MSF Listner](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Listner-Start)
 * [Scrrenshots](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Screenshots)
-* [ADB-Toolkit Options](https://github.com/ASHWIN990/ADB-Toolkit/wiki/ADB-Toolkit-Options)
-* [Metaploit Section](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Metasploit-Section)
 
 
 <h4 align="center"><a href="https://github.com/ASHWIN990/">ASHWINI SAHU<a></h4>
