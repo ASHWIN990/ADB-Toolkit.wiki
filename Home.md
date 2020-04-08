@@ -51,6 +51,3 @@ ADB-Toolkit is a BASH Script with 28 options and an METASPLOIT Section which has
     * [How to Start MSF Listner](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Listner-Start)
 * [Scrrenshots](https://github.com/ASHWIN990/ADB-Toolkit/wiki/Screenshots)
 
-
-<h4 align="center"><a href="https://github.com/ASHWIN990/">ASHWINI SAHU<a></h4>
-<h4 align="center"><a href="https://github.com/ASHWIN990/ADB-Toolkit">ADB-Toolkit<a></h4>
