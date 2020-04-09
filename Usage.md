@@ -23,5 +23,9 @@ and the ADB-Toolkit will be launched for you.
 2. Go to the directory of ADB-Toolkit and type :- **sudo ./ADB-Toolkit.sh**
 3. Go to the directory of ADB-Toolkit and type :- **sudo bash ADB-Toolkit.sh**
 
+<p align="middle" >
+    <a href="https://github.com/ASHWIN990/ADB-Toolkit">
+        <img alt="ADB-Toolkit" src="https://github.com/ASHWIN990/ADB-Toolkit/raw/master/screenshots/git1.jpeg">
+    </a> 
 
-TO BE COMPLETED SOON
+</p>
